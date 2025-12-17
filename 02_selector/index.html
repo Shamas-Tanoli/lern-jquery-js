@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <script src="../jquery.js"></script>
+    </head>
+    <body>
+
+        <h1 class="class">shamas</h1>
+        <h1 id="id">khan</h1>
+        <p>paragraph</p>
+        <p> secongparagraph</p>
+
+
+        <ul class="first">
+            <li>even</li>
+            <li>odd</li>
+        </ul>
+
+        <ul class="second">
+            <li>second</li>
+        </ul>
+
+        <script>
+       $(document).ready(function(){
+        // class selector 
+        // alert($('.class').text());
+        // id 
+        // alert($('#id').text());
+        // tag 
+        // alert($('p').text());
+        // parent child 
+        // alert($('.first li').text());
+        // multiple 
+        // alert($('.first li, .second li').text());
+
+
+        // first para of page 
+        // alert($('p:first').text());
+        // alert($('p:last').text());
+
+        alert($('.first li:odd').text());
+        alert($('.first li:even').text());
+        
+        
+
+
+
+
+       })
+
+        
+       
+    </script>
+    </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <script src="../jquery.js"></script>
+    </head>
+    <body>
+
+        <div class="box"
+            style="height: 30px; width: 30px; background-color: black;">
+
+        </div>
+
+        <div id="parent" style="padding:50px; background:#f0f0f0;">
+            Parent
+            <button id="child">Click Me</button>
+        </div>
+
+        <script>
+        $(document).ready(function(){
+            // $('.box').click(function(){
+            //     alert('done click');
+            // })
+            // $('.box').dblclick(function(){
+            //     alert('done click');
+            // })
+
+            // $('.box').contextmenu(function(e){
+            //     e.preventDefault();
+            //     alert('done click');
+            // })
+            // $('.box').mousedown(function(e){
+            //     e.preventDefault();
+            //     alert('done down');
+            // })
+            // $('.box').mouseup(function(e){
+            //     e.preventDefault();
+            //     alert('done up');
+            // })
+
+            // $('.box').mouseleave(function(e){
+            //     e.preventDefault();
+            //     alert('done leave');
+            // })
+
+//             $('.box').hover(function() {
+//                  $(this).css('background-color', 'yellow'); 
+//                 },
+//                 function() {
+//                      $(this).css('background-color', 'red'); 
+//                 }       
+// );
+
+$('#child').click(function(event) {
+    alert('Child clicked');
+    event.stopPropagation();
+});
+
+$('#parent').click(function(event) {
+    alert('Parent clicked');
+    event.stopPropagation();
+});
+
+
+
+            // $(document).on('click','.box',function(){
+            //        alert('done click');
+            // })
+        });
+
+        
+       
+    </script>
+    </body>
+</html>

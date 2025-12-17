@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <script src="../jquery.js"></script>
+    </head>
+    <body>
+
+        <h1 class="shamas">shamas</h1>
+
+        <script>
+        $(document).ready(function(){
+          
+            $(document).on('keypress',function(e){
+                console.log('keypress');
+                if(e.key =='a'){
+                    console.log('a')
+                }
+                
+            })
+            $(document).on('keydown',function(e){
+                console.log('keydown');
+                
+            })
+            $(document).on('keyup',function(e){
+                console.log('keyup');
+                
+            })
+
+            $(document).keypress(function(e){
+                if(e.key === "a"){
+                    $('body').css('background-color','orange')
+                }
+            })
+
+           
+
+
+        });
+
+        
+       
+    </script>
+    </body>
+</html>

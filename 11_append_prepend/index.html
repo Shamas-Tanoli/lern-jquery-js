@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <ol>
+        <li>shamas</li>
+    </ol>
+    
+    <button id="append">append</button>
+    <button id="prepend">prepend</button>
+
+    <script src="../jquery.js"></script>
+  <script>
+    $(document).ready(function(){
+        $('#append').click(function(){
+            $('ol').append('<li>fozan</li>')
+        })
+
+        $('#prepend').click(function(){
+            $('ol').prepend('<li>zain</li>')
+        })
+    })
+  </script>
+</body>
+</html>

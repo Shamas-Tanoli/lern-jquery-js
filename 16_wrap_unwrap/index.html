@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shamas</title>
+</head>
+<body>
+
+    <h1 class="wrap">shamas</h1>
+    <button class="wrapbtn">wrap</button>
+
+    <div class="div">
+
+        <h1 class="unwrap">unwrap</h1>
+        </div>
+     <button class="unwrapbtn">unwrap</button>
+
+    <script src="../jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.wrapbtn').click(function(){
+                $('.wrap').wrap("<div style='border:2px solid red; padding:10px; margin:10px;'></div>")
+            })
+
+            $('.unwrapbtn').click(function(){
+                $('.unwrap').unwrap()
+            })
+        })
+
+        </script>
+</body>
+</html>

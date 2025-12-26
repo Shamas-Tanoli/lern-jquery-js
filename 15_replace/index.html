@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="demo" id="replaceWithDemo">
+        <h3>replaceWith Demo</h3>
+        <p class="shams">Original Text 1</p>
+        <p class="shams">Original Text 2</p>
+        <button id="replaceWithBtn">Replace With</button>
+    </div>
+
+    <div class="demo" id="replaceAllDemo">
+        <h3>replaceAll Demo</h3>
+        <p class="shams">Original Text 1</p>
+        <p class="shams">Original Text 2</p>
+        <button id="replaceAllBtn">Replace All</button>
+    </div>
+    
+
+    <script src="../jquery.js"></script>
+    <script>
+
+       $(document).ready(function(){
+
+            $('#replaceWithBtn').click(function(){
+                $('#replaceWithDemo .shams').replaceWith('<h1>Replaced with replaceWith</h1>');
+            });
+
+            $('#replaceAllBtn').click(function(){
+                $('<h1>Replaced with replaceAll</h1>').replaceAll('#replaceAllDemo .shams');
+            });
+
+        });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    #box{
+        margin: 20px;
+        width: 300px;
+        height: 150px;
+        border: 10px solid black;
+        padding: 10px;
+        box-sizing: border-box;
+        overflow: auto;
+        background-color: orange;
+        color: black;
+       
+    }
+    button{
+      margin: 20px;
+        padding: 5px 10px;
+        font-size: 16px;
+    }
+</style>
+<body>
+
+    <div id="box">
+       <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum numquam eveniet suscipit qui repellendus fugiat iure fugit. Quibusdam fugit nobis magni excepturi quidem.
+    </p></div>
+
+    <button class="width-btn">Width</button>
+    <button class="height-btn">Height</button>
+
+    <script src="../jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.width-btn').click(function(){
+                // alert($('#box').width());
+                // alert($('#box').innerWidth());
+                // alert($('#box').outerWidth());
+                // alert($('#box').outerWidth(true));
+            });
+            $('.height-btn').click(function(){
+                // alert($('#box').height());
+                // alert($('#box').innerHeight());
+                // alert($('#box').outerHeight());
+                alert($('#box').outerHeight(true));
+            });
+        });
+    </script>
+</body>
+</html>

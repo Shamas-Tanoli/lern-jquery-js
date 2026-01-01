@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam iure magnam vitae labore fugit aperiam nobis quod, libero vero fugiat amet neque. Ratione!</p>
+
+
+
+<script src="../jquery.js"></script>
+<script>
+    $(document).ready(function(){
+    //    $(document).on('mousemove','p',function(e){
+    //         //   console.log('e.pageX:', e.pageX, 'e.pageY:', e.pageY);
+    //         console.log(e.type);
+    //    })
+    //    $(document).on('mousedown','p',function(e){
+    //         //   console.log('e.pageX:', e.pageX, 'e.pageY:', e.pageY);
+    //         console.log(e.which);
+    //    })
+       $(document).on('mousedown',function(e){
+            console.log(e.target);
+       })
+
+    });
+</script>
+</body>
+</html>

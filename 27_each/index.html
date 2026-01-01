@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested Boxes</title>
+    
+</head>
+<body>
+
+
+    <ul>
+        <li>shamas</li>
+        <li>shamas khan </li>
+        <li>shamas khan tanoli </li>
+    </ul>
+<script src="../jquery.js"></script>
+<script>
+    $(document).ready(function(){
+   
+         $('li').each(function(index, element){
+            $(this).text('Item ' + index + ': ' + $(this).text());
+           
+         });
+
+       
+    });
+</script>
+</body>
+</html>

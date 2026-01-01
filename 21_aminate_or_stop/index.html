@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    #box{
+        margin: 20px;
+        width: 300px;
+        height: 150px;
+        border: 10px solid black;
+        padding: 10px;
+        box-sizing: border-box;
+        overflow: auto;
+        background-color: orange;
+        color: black;
+       
+    }
+    button{
+      margin: 20px;
+        padding: 5px 10px;
+        font-size: 16px;
+    }
+</style>
+<body>
+
+    <div id="box">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+    <button class="animate">animate</button>
+    <button class="stop">stop</button>
+
+    <script src="../jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.animate').click(function(){
+                $('#box').animate({
+                    scrollTop: 100
+                }, 2000
+                );
+               
+            });
+
+            $('.stop').click(function(){
+               $('#box').stop();
+            });
+           
+     });
+      
+    </script>
+</body>
+</html>

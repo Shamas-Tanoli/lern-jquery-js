@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested Boxes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 30px;
+        }
+
+        /* Main Outer Box */
+        .main-outer {
+            background: #ffcccc;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* Outer Box */
+        .outer {
+            background: #cce5ff;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        /* Inner Box */
+        .inner {
+            background: #d4edda;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        /* Small Boxes */
+        .boxes {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .box {
+            flex: 1;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .box1 { background: #ff5733; }
+        .box2 { background: #6f42c1; }
+        .box3 { background: #20c997; }
+
+        h2, h3, h4 {
+            margin: 0 0 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-outer">
+    <h2>Main Outer Box</h2>
+
+    <div class="outer">
+        <h3>Outer Box</h3>
+
+        <div class="inner" style="position: relative;">
+            <h4>Inner Box</h4>
+
+            <div class="boxes">
+                <div class="box box1">Box 1</div>
+                <div class="box box2">Box 2</div>
+                <div class="box box3">Box 3</div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<script src="../jquery.js"></script>
+<script>
+    $(document).ready(function(){
+    //    $('.box2').parent().css('backgroundColor', 'black');
+    //    $('.box2').parents().css('backgroundColor', 'black');
+    //    $('.box2').parentsUntil('.main-outer').css('backgroundColor', 'black');
+       $('.boxes').offsetParent().css('backgroundColor', 'black');
+       
+
+       
+    });
+</script>
+</body>
+</html>

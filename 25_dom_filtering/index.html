@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested Boxes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 30px;
+        }
+
+        /* Main Outer Box */
+        .main-outer {
+            background: #ffcccc;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* Outer Box */
+        .outer {
+            background: #cce5ff;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        /* Inner Box */
+        .inner {
+            background: #d4edda;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        /* Small Boxes */
+        .boxes {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .box {
+            flex: 1;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .box1 { background: #ff5733; }
+        .box2 { background: #6f42c1; }
+        .box3 { background: #20c997; }
+
+        h2, h3, h4 {
+            margin: 0 0 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-outer">
+    <h2>Main Outer Box</h2>
+
+    <div class="outer">
+        <h3>Outer Box</h3>
+
+        <div class="inner" style="position: relative;">
+            <h4>Inner Box</h4>
+
+            <div class="boxes">
+                <div class="box box1">Box 1</div>
+                <div class="box box2">Box 2
+                    <div class="box red">
+                        Nested Box
+                        <div class="box red orange">
+                        Nested Box
+                    </div>
+                    </div>
+                </div>
+                <div class="box box3">Box 3</div>
+            </div>
+
+            
+
+        </div>
+    </div>
+</div>
+
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, accusantium!</p>
+<ul>
+    <li>shamas</li>
+    <li>para</li>
+    <li>raza</li>
+    <li>ammar</li>
+</ul>
+
+<p class="test">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, accusantium!</p>
+
+
+<script src="../jquery.js"></script>
+<script>
+    $(document).ready(function(){
+   
+    
+    //    $('p').first().css('backgroundColor', 'red');
+    //    $('li').last().css('backgroundColor', 'red');
+    //    $('li').eq(1).css('backgroundColor', 'red');
+    //    $('p').filter('.test').css('backgroundColor', 'red');
+       $('p').not('.test').css('backgroundColor', 'red');
+
+       
+    });
+</script>
+</body>
+</html>
